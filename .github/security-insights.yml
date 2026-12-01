@@ -8,10 +8,10 @@ project:
   name: tdigest-rs
   homepage: https://github.com/G-Research/tdigest-rs
   administrators:
-    - name: Ingolfur Edvardsson
+    - name: Adam Reeve
       affiliation: G-Research
-      email: 
-      social: https://github.com/ingolfured
+      email: adam.reeve@gr-oss.io
+      social: https://github.com/adamreeve
       primary: true
   repositories:
     - name: tdigest-rs
@@ -30,10 +30,10 @@ repository:
   accepts-change-request: true
   accepts-automated-change-request: false
   core-team:
-    - name: Ingolfur Edvardsson
+    - name: Adam Reeve
       affiliation: G-Research
-      email: 
-      social: https://github.com/ingolfured
+      email: adam.reeve@gr-oss.io
+      social: https://github.com/adamreeve
       primary: true
   license:
     url: https://github.com/G-Research/tdigest-rs/blob/main/LICENSE
