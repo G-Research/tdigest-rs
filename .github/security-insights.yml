@@ -1,0 +1,45 @@
+header:
+  schema-version: 2.2.0
+  last-updated: '2026-12-03'
+  last-reviewed: '2026-12-03'
+  url: https://github.com/G-Research/tdigest-rs/tree/main/.github/security-insights.yml
+
+project:
+  name: tdigest-rs
+  homepage: https://github.com/G-Research/tdigest-rs
+  administrators:
+    - name: Adam Reeve
+      affiliation: G-Research
+      email: adam.reeve@gr-oss.io
+      social: https://github.com/adamreeve
+      primary: true
+  repositories:
+    - name: tdigest-rs
+      url: https://github.com/G-Research/tdigest-rs
+      comment: |
+        tdigest-rs is the core repo for the tdigest-rs project.
+  vulnerability-reporting:
+    reports-accepted: true
+    bug-bounty-available: false
+    policy: https://github.com/G-Research/tdigest-rs/blob/main/SECURITY.md
+
+repository:
+  url: https://github.com/G-Research/tdigest-rs
+  status: active
+  bug-fixes-only: false
+  accepts-change-request: true
+  accepts-automated-change-request: false
+  core-team:
+    - name: Adam Reeve
+      affiliation: G-Research
+      email: adam.reeve@gr-oss.io
+      social: https://github.com/adamreeve
+      primary: true
+  license:
+    url: https://github.com/G-Research/tdigest-rs/blob/main/LICENSE
+    expression: Apache-2.0
+  security:
+    assessments:
+      self:
+        comment: |
+          Self assessment has not yet been completed.
